@@ -1,0 +1,620 @@
+<link rel ="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bhaiksuki&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+DE+SAS:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..&display=swap" rel="stylesheet">* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #2D2D2D;
+}
+
+.one {
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1 {
+    color: #F8F9FF;
+    font-weight: 700;
+    font-size: 61px;
+}
+
+p {
+    color: #F8F9FF;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.btn {
+    background-color: #2D2D2D;
+    padding: 25px 50px;
+    color: #F8F9FF;
+    border: 2px solid #AC6CFF;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #AC6CFF;
+}
+
+span {
+    color: #AC6CFF;
+    font-weight: 700;
+    font-size: 61px;
+}
+
+.btn2 {
+    background-color: #2D2D2D;
+    color: #F8F9FF;
+    border: 1px solid #F8F9FF;
+    border-radius: 50px;
+    padding: 25px 50px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn2:hover {
+    color: #AC6CFF;
+    background-color: #F8F9FF;
+}
+
+.three {
+    background-color: #AC6CFF;
+    width: 587px;
+    height: 557px;
+    border-radius: 50px;
+}
+
+.four {
+    padding-top: 50px;
+    background-color: #AC6CFF;
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.five {
+    color: #F8F9FF;
+}
+
+svg {
+    background-color: #F8F9FF;
+    border-radius: 50px;
+}
+
+.abc {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 50px;
+}
+
+.six {
+    display: flex;
+    justify-content: space-around;
+}
+
+h2.heading {
+    color: #F8F9FF;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.nine {
+    padding-top: 40px;
+    border: 1px solid #AC6CFF;
+    width: 250px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    border-radius: 20px;
+}
+
+.nine:hover {
+    background-color: #AC6CFF;
+}
+
+.combine {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #2B2038;
+    width: 100%;
+}
+
+.seven {
+    display: flex;
+    justify-content: space-around;
+}
+
+.eleven {
+    padding-top: 50px;
+    padding-left: 150px;
+    display: flex;
+    align-items: center;
+    color: #F8F9FF;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.bt {
+    background-color: #2D2D2D;
+    padding: 25px 50px;
+    color: #F8F9FF;
+    border: 2px solid #AC6CFF;
+    border-radius: 50px;
+    width: 200px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.bt:hover {
+    background-color: #AC6CFF;
+}
+
+.thirteen {
+    padding-top: 80px;
+    background-color: #2B2038;
+    width: 100%;
+    height: 400px;
+}
+
+.fifteen{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.sixteen {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.seventeen {
+    padding-top: 80px;
+}
+
+.nineteen {
+    margin: auto;
+    padding-top: 30px;
+    text-align: center;
+    background-color: #AC6CFF;
+    width: 857px;
+    padding-bottom: 30px;
+    border-radius: 30px;
+}
+
+.twentyone {
+    padding-top: 60px;
+    background-color: #AC6CFF;
+}
+
+.twentythree {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #2B2038;
+    width: 309px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+.twentytwo {
+    padding-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+ul {
+    color: #F8F9FF;
+}
+
+h2.goggle {
+    color: #F8F9FF;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.hd {
+    padding-top: 10px;
+    color: #F8F9FF;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.bbc {
+    color: #F8F9FF;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.twentyfour {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 100px;
+    background-color: #2B2038;
+    width: 100%;
+    padding-bottom: 100px;
+}
+
+header {
+    padding: 26px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+a {
+    position: relative;
+    text-decoration: none;
+    color: #F8F9FF;
+}
+
+a {
+    position: relative;
+    text-decoration: none;
+    color: #F8F9FF;
+    padding-bottom: 5px;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #AC6CFF;
+    transition: width 0.4s ease;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.twentyeight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.twentyeight>a {
+    color: #AC6CFF;
+}
+
+.twentyseven {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer {
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.div {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+hr {
+    height: 3px;
+    background-color: #F8F9FF;
+    width: 90%;
+    margin: auto;
+    border: none;
+}
+
+.divfoot {
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.huzaifa{
+    width: 100px;
+    height: 100px;
+    background-color: #AC6CFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+
+
+
+@media (max-width: 1000px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 10px;
+    }
+
+    span {
+        font-size: 25px;
+    }
+
+    .btn {
+        padding: 15px 30px;
+        font-size: 12px;
+    }
+
+    .btn2 {
+        padding: 15px 30px;
+        font-size: 12px;
+    }
+
+    .three>img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .three {
+        width: 300px;
+        height: 300px;
+    }
+
+
+    .four {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .nine {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        width: 200px;
+    }
+
+
+    .combine {
+        padding-top: 80px;
+        padding-bottom: 80px;
+        width: 100%;
+    }
+
+
+    .eleven {
+        padding-top: 10px;
+        padding-left: 70px;
+        font-size: 28px;
+    }
+
+    .ten>img {
+        width: 400px;
+    }
+
+    .bt {
+        padding: 20px 30px;
+        font-size: 12px;
+    }
+
+    .thirteen {
+        padding-top: 40px;
+        width: 100%;
+    }
+
+    .seventeen {
+        padding-top: 40px;
+    }
+
+    .nineteen {
+        width: 600px;
+    }
+
+    .twentyone {
+        padding-top: 20px;
+    }
+
+    .twentythree {
+        width: 250px;
+    }
+
+    .twentytwo {
+        padding-bottom: 60px;
+        gap: 20px;
+    }
+
+    .hd {
+        padding-top: 0px;
+        font-size: 30px;
+    }
+
+    .bbc {
+        font-size: 15px;
+    }
+
+    .twentyfour {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    header {
+        padding: 26px 0;
+    }
+
+    .footer {
+        padding-top: 40px;
+    }
+
+    span.style {
+        font-size: 15px;
+    }
+
+    .styl {
+        font-size: 18px;
+    }
+
+    .divfoot {
+        padding: 0px 100px;
+    }
+
+}
+
+@media (min-width: 1600px) {
+    .container{
+        max-width: 1400px;
+    }
+
+    body{
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .twentyseven {
+        justify-content: center;
+    }
+
+    nav ul.header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .twentyeight {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .one {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    h1,
+    span {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .three {
+        width: 90%;
+        height: auto;
+    }
+
+    .three img {
+        width: 100%;
+        height: auto;
+    }
+
+    .six {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .seven {
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .nine {
+        width: 85%;
+    }
+
+    .eleven {
+        padding-left: 0;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .ten img {
+        width: 90%;
+        height: auto;
+    }
+
+    .nineteen {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .twentytwo {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .twentythree {
+        width: 85%;
+    }
+
+    .twentyfour {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .div {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .divfoot {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    hr {
+        width: 80%;
+    }
+}
